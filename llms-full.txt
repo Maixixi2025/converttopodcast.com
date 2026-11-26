@@ -1,0 +1,130 @@
+# ConvertToPodcast — Full Site Listing
+
+> ConvertToPodcast is an AI tool to convert PDF, articles, web pages, and text into natural-sounding podcast conversations. Sign up free to get 30 credits/month.
+
+## What it does
+
+Turn anything into a podcast: upload a PDF, paste a URL, or type your text — get a natural two-host AI podcast conversation in seconds. Like NotebookLM, but with a free 30-credit monthly tier.
+
+## How it works
+
+1. Add Your Content — upload a PDF, paste a URL, or type your text.
+2. AI Writes the Script — the AI turns your content into a natural two-host podcast conversation.
+3. Listen & Download — listen in the browser and download your generated podcast as an MP3 file. Pro and Ultra plans have high-quality audio with ElevenLabs voices.
+
+## Frequently asked questions
+
+- Is this like Google NotebookLM?
+  Yes! Similar to NotebookLM's Audio Overviews, but you can use any content — URLs, PDFs, or plain text. Sign up free for 30 credits/month to start generating.
+- How many podcasts can I generate for free?
+  The free plan gives you 30 credits per month (1 credit = 1 minute of generated audio). That's about 15 short podcasts or 3-4 full-length ones. Upgrade to Pro for 1,000 credits/month.
+- What languages are supported?
+  Currently English, Chinese, Spanish, Japanese, and Portuguese. More languages coming soon.
+- Can I download the podcast?
+  Yes! You can download your generated podcast as an MP3 file. Pro and Ultra plans have high-quality audio with ElevenLabs voices.
+- Can I use the audio commercially?
+  Yes, all generated audio on paid plans comes with full commercial rights. Free tier is for personal use only.
+
+## Tools
+
+### PDF to Podcast
+
+- URL: https://converttopodcast.com/tools/pdf-to-podcast/
+- Free tool to convert PDF files into natural-sounding AI podcast conversations. Upload reports, ebooks, whitepapers — listen on the go. No login required.
+
+### Article to Podcast
+
+- URL: https://converttopodcast.com/tools/article-to-podcast/
+- Turn any online article or blog post into an engaging AI podcast. Free tool — paste the article text or URL and get a natural conversation in seconds.
+
+### URL to Podcast
+
+- URL: https://converttopodcast.com/tools/url-to-podcast/
+- Free tool to convert any webpage URL into an AI podcast. Paste a link, get a natural conversation summary. No signup needed — works with news, blogs, docs.
+
+### Text to Podcast
+
+- URL: https://converttopodcast.com/tools/text-to-podcast/
+- Free text-to-podcast converter. Paste any text and get a natural AI podcast conversation. Perfect for notes, drafts, and custom content. No login required.
+
+### Blog to Podcast
+
+- URL: https://converttopodcast.com/tools/blog-to-podcast/
+- Free tool to convert blog posts into AI podcast episodes. Transform your written content into audio for your audience. Perfect for bloggers and content creators.
+
+### Book to Podcast
+
+- URL: https://converttopodcast.com/tools/book-to-podcast/
+- Free AI tool to convert book summaries, chapters, and excerpts into podcast conversations. Get the key insights from any book in audio format.
+
+### Document to Podcast
+
+- URL: https://converttopodcast.com/tools/document-to-podcast/
+- Free tool to convert business documents, reports, and proposals into podcast audio. Perfect for busy professionals who need to review documents on the go.
+
+### Email to Podcast
+
+- URL: https://converttopodcast.com/tools/email-to-podcast/
+- Free tool to convert email newsletters and long email threads into podcast audio. Catch up on your inbox by listening — not reading.
+
+### Essay to Podcast
+
+- URL: https://converttopodcast.com/tools/essay-to-podcast/
+- Free tool to convert essays, academic writing, and long-form content into podcast conversations. Perfect for students, writers, and lifelong learners.
+
+### Lecture to Podcast
+
+- URL: https://converttopodcast.com/tools/lecture-to-podcast/
+- Free tool to convert lecture notes, class materials, and educational content into podcast audio. Learn from your course materials anywhere.
+
+### News to Podcast
+
+- URL: https://converttopodcast.com/tools/news-to-podcast/
+- Free tool to convert news articles and headlines into quick podcast summaries. Stay informed without reading — listen to news as AI-generated audio.
+
+### Notes to Podcast
+
+- URL: https://converttopodcast.com/tools/notes-to-podcast/
+- Free tool to convert your study notes, meeting notes, and outlines into podcast audio. Perfect for passive learning and revision. Turn notes into conversations.
+
+### Research Paper to Podcast
+
+- URL: https://converttopodcast.com/tools/research-paper-to-podcast/
+- Turn complex academic papers and research PDFs into easy-to-understand podcast conversations. Free AI tool — understand research without reading every word.
+
+### Transcript to Podcast
+
+- URL: https://converttopodcast.com/tools/transcript-to-podcast/
+- Free tool to convert meeting transcripts, interview transcripts, and video captions into podcast audio. Review conversations by listening instead of scrolling.
+
+## Pages
+
+### Home
+
+- URL: https://converttopodcast.com/
+- Turn anything into a podcast — upload a PDF, paste a URL, or type your text and get a natural two-host AI podcast conversation in seconds. Like NotebookLM, but with a free 30-credit monthly tier.
+
+### Blog
+
+- URL: https://converttopodcast.com/blog/
+- Practical guides on turning PDFs, articles, research papers and notes into podcasts. AI audio tips, NotebookLM comparisons, and productivity workflows.
+
+### Why ConvertToPodcast: 7 Reasons It's the Best Free AI Podcast Generator in 2026
+
+- URL: https://converttopodcast.com/blog/2026-07-05-why-converttopodcast/
+- ConvertToPodcast turns URLs, PDFs, and text into natural two-host AI podcast conversations — for free. Here are 7 reasons it stands out in 2026, plus how it compares to NotebookLM and ElevenLabs.
+
+### Contact
+
+- URL: https://converttopodcast.com/contact/
+- Reach the ConvertToPodcast team. Contact us for support, partnerships, feedback, or press inquiries. We typically reply within 1 business day.
+
+### Privacy Policy
+
+- URL: https://converttopodcast.com/privacy/
+- How ConvertToPodcast handles your data: what we collect, how we use it, and your rights. Covers Supabase auth, content uploads, and audio generation logs.
+
+### Terms of Service
+
+- URL: https://converttopodcast.com/terms/
+- ConvertToPodcast terms of service. Covers acceptable use, account rules, billing, refunds, and content rights for generated podcasts.
