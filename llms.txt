@@ -4,10 +4,10 @@
 
 ## Tools
 
-- [PDF to Podcast](https://converttopodcast.com/tools/pdf-to-podcast/): Free tool to convert PDF files into natural-sounding AI podcast conversations. Upload reports, ebooks, whitepapers — listen on the go. No login required.
+- [PDF to Podcast](https://converttopodcast.com/tools/pdf-to-podcast/): Free tool to convert PDF files into natural-sounding AI podcast conversations. Upload reports, ebooks, whitepapers — listen on the go. A free account is required.
 - [Article to Podcast](https://converttopodcast.com/tools/article-to-podcast/): Turn any online article or blog post into an engaging AI podcast. Free tool — paste the article text or URL and get a natural conversation in seconds.
-- [URL to Podcast](https://converttopodcast.com/tools/url-to-podcast/): Free tool to convert any webpage URL into an AI podcast. Paste a link, get a natural conversation summary. No signup needed — works with news, blogs, docs.
-- [Text to Podcast](https://converttopodcast.com/tools/text-to-podcast/): Free text-to-podcast converter. Paste any text and get a natural AI podcast conversation. Perfect for notes, drafts, and custom content. No login required.
+- [URL to Podcast](https://converttopodcast.com/tools/url-to-podcast/): Free tool to convert any webpage URL into an AI podcast. Paste a link, get a natural conversation summary. Free account required — works with news, blogs, docs.
+- [Text to Podcast](https://converttopodcast.com/tools/text-to-podcast/): Free text-to-podcast converter. Paste any text and get a natural AI podcast conversation. Perfect for notes, drafts, and custom content. A free account is required.
 - [Blog to Podcast](https://converttopodcast.com/tools/blog-to-podcast/): Free tool to convert blog posts into AI podcast episodes. Transform your written content into audio for your audience. Perfect for bloggers and content creators.
 - [Book to Podcast](https://converttopodcast.com/tools/book-to-podcast/): Free AI tool to convert book summaries, chapters, and excerpts into podcast conversations. Get the key insights from any book in audio format.
 - [Document to Podcast](https://converttopodcast.com/tools/document-to-podcast/): Free tool to convert business documents, reports, and proposals into podcast audio. Perfect for busy professionals who need to review documents on the go.
