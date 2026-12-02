@@ -375,11 +375,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const remaining = currentSession.remaining ?? 30;
       navCreditNum.textContent = remaining;
       creditCount.innerHTML = `Your plan: <strong>${remaining} credits remaining this month</strong>`;
+      hideAuthNotice();
     } else {
       navSignin.style.display = 'inline-flex';
       navAccount.style.display = 'none';
       navCreditPill.style.display = 'none';
-      // Anonymous state — invite to sign up so they can start using the tool
+      // Anonymous state — show the sign-up notice above the generator and
+      // invite to sign up so they can start using the tool
+      showAuthNotice();
       creditCount.innerHTML = `<a href="#" id="credit-cta-inline">Sign up free</a> to get <strong>30 credits/month</strong>. 1 credit = 1 minute of audio.`;
       // Wire the inline CTA to open the auth modal
       const cta = document.getElementById('credit-cta-inline');
@@ -395,6 +398,30 @@ document.addEventListener('DOMContentLoaded', () => {
       console.warn('getFullSession failed', e);
     }
     renderAuthState();
+  }
+
+
+  // ---- Auth notice above the generator (anonymous visitors) ----
+  // The generator requires a free account, so anonymous visitors see the
+  // sign-up prompt before the form — not a 401 after clicking Generate.
+  function showAuthNotice() {
+    const card = document.querySelector('.tool-card');
+    if (!card) return;
+    let notice = document.getElementById('auth-notice');
+    if (!notice) {
+      notice = document.createElement('div');
+      notice.id = 'auth-notice';
+      notice.className = 'auth-notice';
+      notice.innerHTML = '&#128274; A free account is required to generate podcasts. <a href="#" id="auth-notice-cta">Sign up free</a> \u2014 it takes seconds, no credit card needed.';
+      card.parentNode.insertBefore(notice, card);
+      const cta = document.getElementById('auth-notice-cta');
+      if (cta) cta.addEventListener('click', (e) => { e.preventDefault(); openAuthModal(); });
+    }
+    notice.style.display = 'block';
+  }
+  function hideAuthNotice() {
+    const notice = document.getElementById('auth-notice');
+    if (notice) notice.style.display = 'none';
   }
 
   // ---- Init: wait for supabase-js, then wire up auth listener ----
