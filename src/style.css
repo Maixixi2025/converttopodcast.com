@@ -713,3 +713,7 @@ body {
   min-height: 18px;
   color: var(--muted, #6b7280);
 }
+
+/* Auth notice shown above the generator for anonymous visitors */
+.auth-notice { background: rgba(99,102,241,.12); border: 1px solid rgba(99,102,241,.45); color: var(--text); border-radius: 12px; padding: 12px 16px; margin-bottom: 16px; text-align: center; font-size: .95rem; line-height: 1.5; }
+.auth-notice a { color: var(--accent-hover); font-weight: 600; }
