@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://converttopodcast.com/blog/</loc>
-    <lastmod>2026-12-02T20:24:00+08:00</lastmod>
+    <lastmod>2026-12-09T10:00:00+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -21,6 +21,12 @@
   <url>
     <loc>https://converttopodcast.com/blog/2026-12-02-how-to-turn-a-pdf-into-a-podcast/</loc>
     <lastmod>2026-12-02T20:24:00+08:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://converttopodcast.com/blog/2026-12-09-how-to-turn-lecture-notes-into-a-podcast/</loc>
+    <lastmod>2026-12-09T10:00:00+08:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
